@@ -1,0 +1,20 @@
+{
+  "name": "docsetmcp",
+  "package": "docsetmcp",
+  "version": "1.0.0",
+  "title": "مكتبة docsetmcp — مكتبة docsetmcp للغة APL للغة APL",
+  "description": "مكتبة docsetmcp للغة APL. كلمات عربية للغة APL تلف حزمة docsetmcp.",
+  "entry": "docsetmcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docsetmcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docsetmcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docsetmcp"
+}
