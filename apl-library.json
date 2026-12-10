@@ -3,7 +3,7 @@
  "package": "docsetmcp",
  "version": "1.0.0",
  "title": "مكتبة docsetmcp للغة APL",
- "description": "مكتبة docsetmcp للغة APL. كلمات عربية للغة APL تلف حزمة docsetmcp.",
+ "description": "البحث في التوثيق المحلي عبر MCP بأسماء عربية: توثيق Apple وأقسام نقاشه.",
  "entry": "docsetmcp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
